@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f6f8;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+    /* overflow: hidden; */
+    overflow-y: hidden;
+}
+
+
+/* Mobile Support */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}

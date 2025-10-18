@@ -1,0 +1,14 @@
+.home {
+    flex: 1;
+    padding: 20px;
+    background-color: #f4f6f8;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .home {
+        padding: 10px;
+    }
+}

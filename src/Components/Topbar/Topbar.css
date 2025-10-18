@@ -1,0 +1,74 @@
+.topbar {
+    width: 100%;
+    height: 60px;
+    background-color: #1e88e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topbarWrapper {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topLeft .Logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.topRight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.topbarIconContainer {
+    position: relative;
+    color: white;
+    cursor: pointer;
+    font-size: 1.3rem;
+}
+
+.topIconBag {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background-color: #ff3d00;
+    color: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.topAvatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .topRight {
+        gap: 10px;
+    }
+    .topbarWrapper {
+        width: 95%;
+    }
+}

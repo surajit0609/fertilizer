@@ -1,0 +1,48 @@
+.chart {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px;
+}
+
+.chartTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.chartSelect {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.chartSelect h5 {
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.chartSelect select {
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background-color: #fefefe;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .chart {
+        padding: 10px;
+    }
+    .chartSelect {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

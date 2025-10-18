@@ -1,0 +1,42 @@
+.featured {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+}
+
+.featuredpiechart {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.featuredItem {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.widgetsm {
+    flex: 1 1 300px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .featuredpiechart,
+    .featuredItem {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .featured {
+        padding: 10px;
+    }
+}
